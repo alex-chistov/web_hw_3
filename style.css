@@ -134,7 +134,7 @@ button:active {
 
 #moviesList {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -188,6 +188,10 @@ button:active {
   select {
     font-size: 0.95rem;
   }
+
+  #moviesList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 480px) {
@@ -213,5 +217,9 @@ button:active {
 
   h1 {
     font-size: 1.6rem;
+  }
+
+  #moviesList {
+    grid-template-columns: 1fr;
   }
 }

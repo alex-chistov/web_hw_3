@@ -1,14 +1,7 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-    base: '/web_hw_2/',
-    build: {
-        rollupOptions: {
-            input: {
-                main: 'index.html',
-                movies: 'movies.html',
-                currency: 'advices.html',
-            },
-        },
-    },
+  plugins: [react()],
+  base: "/web_hw_3/",
 });
